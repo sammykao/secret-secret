@@ -1,0 +1,85 @@
+#openBtn {
+  position: fixed;
+  right: 0px;
+  top: 40%;
+  z-index: 1000;
+  width: 60px;
+  border: 2px solid #739562;
+  border-right: none;
+  border-radius: 8px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  padding: 20px 5px;
+  background: #ffffff;
+}
+#openBtnIcon {
+  width: 50px;
+}
+
+.tooltip-container {
+  position: relative;
+  display: flex;
+}
+
+.tooltip-container .tooltip-content {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background-color: white;
+  color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  width: 120px;
+}
+
+.tooltip-container .tooltip-content button {
+  color: #8b4513;
+  text-decoration: none;
+  display: block;
+  margin: 5px 0;
+  font-size: 14px;
+  background: none;
+  border: none;
+  padding: 0;
+}
+.tooltip-container .tooltip-content button:hover {
+  color: #e1b689;
+  text-decoration: underline;
+}
+
+.tooltip-container .expand-button:focus + .tooltip-content,
+.tooltip-container .expand-button:active + .tooltip-content,
+.tooltip-container .tooltip-content:hover {
+  display: block;
+}
+
+.expand-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #42603c;
+  cursor: pointer;
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+}
+
+.expand-button img {
+  vertical-align: middle;
+  margin-right: 3px;
+}
+
+.expand-button svg {
+  vertical-align: middle;
+  margin-left: 1px;
+  margin-top: 4px;
+  width: 12px;
+  height: 12px;
+}
+
+.ContextMenu.tooltip-container > .expand-button > img {
+  width: 28px;
+}

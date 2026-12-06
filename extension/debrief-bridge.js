@@ -1,0 +1,2 @@
+(()=>{"use strict";let e=location.href;setInterval((()=>{const c=location.href;if(c!==e){e=c;const t=new URLSearchParams(location.search);"true"===t.get("successful")&&chrome.runtime.sendMessage({action:"debriefSaved"}).catch((()=>{})),"true"===t.get("canceled")&&chrome.runtime.sendMessage({action:"debriefCanceled"}).catch((()=>{}))}}),300)})();
+//# sourceMappingURL=debrief-bridge.js.map
